@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>lcmybob-alt · 个人主页</title>
+  <meta name="description" content="lcmybob-alt 的个人主页：记录 AI 探索、效率工具、编程实践与个人作品。" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    // Apply saved or system color scheme before first paint to prevent flash.
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>lcmybob-alt</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#about">关于我</a>
+        <a href="#focus">关注方向</a>
+        <a href="#projects">作品</a>
+        <a href="#contact">联系</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换浅色或深色模式" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- SECTION: ABOUT -->
+    <section id="about" class="hero">
+      <div class="status-pill">
+        <span class="status-indicator" aria-hidden="true"></span>
+        <span>持续学习与探索中</span>
+      </div>
+      <h1 class="hero-title">你好，我是 <span class="accent">lcmybob-alt</span></h1>
+      <p class="hero-subtitle">
+        这里是我用来沉淀想法、记录学习与展示小作品的数字名片。
+        关注 AI 应用实践、轻量级效率工具，以及用更优雅的方式解决日常问题。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">查看精选作品</a>
+        <a class="btn btn-secondary" href="https://github.com/lcmybob-alt" target="_blank" rel="noopener noreferrer">
+          访问 GitHub
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7M7 7h10v10"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION: FOCUS -->
+    <section id="focus" class="section">
+      <div class="section-head">
+        <span class="section-kicker">FOCUS</span>
+        <h2 class="section-title">兴趣与探索</h2>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.9 5.8L20 10.7l-5.1 3.7 1.9 5.9L12 16.8l-4.8 3.5 1.9-5.9L4 10.7l6.1-1.9L12 3z"></path>
+            </svg>
+          </div>
+          <h3>AI 应用与玩法</h3>
+          <p>探索多模态模型、AI 智能体与自动化工作流，把前沿 AI 工具融入真实生活与创作场景。</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+            </svg>
+          </div>
+          <h3>轻量效率工具</h3>
+          <p>偏爱开源、干净、隐私优先的效率软件与自动化脚本，减少繁琐重复的操作成本。</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3>编程与小项目</h3>
+          <p>边学边做，从小型实用网页和脚本出发，用清晰简单的代码把想法快速变成可用产品。</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+          </div>
+          <h3>记录与个人沉淀</h3>
+          <p>整理实用知识、工具清单与阶段复盘，让每一次探索都留下可复用的经验。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION: PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <span class="section-kicker">PROJECTS</span>
+        <h2 class="section-title">精选作品与实验</h2>
+      </div>
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="tag">已上线</span>
+            <span class="project-stack">HTML · CSS · GitHub Pages</span>
+          </div>
+          <h3>极简个人主页</h3>
+          <p>零构建依赖的纯静态个人名片网站，支持浅色/深色主题自适应，托管于 GitHub Pages，方便随时迭代。</p>
+          <a class="text-link" href="https://github.com/lcmybob-alt/lcmybob-alt.github.io" target="_blank" rel="noopener noreferrer">
+            查看源码
+            <span aria-hidden="true">→</span>
+          </a>
+        </article>
+
+        <article class="project-card project-placeholder">
+          <div class="project-meta">
+            <span class="tag tag-muted">规划中</span>
+            <span class="project-stack">AI · 效率工作流</span>
+          </div>
+          <h3>AI 效率小工具集</h3>
+          <p>预留作品位——后续可以把你做的 AI 提示词合集、小工具脚本或自动化实践展示在这里。</p>
+        </article>
+
+        <article class="project-card project-placeholder">
+          <div class="project-meta">
+            <span class="tag tag-muted">规划中</span>
+            <span class="project-stack">笔记 · 精选分享</span>
+          </div>
+          <h3>精选开源工具清单</h3>
+          <p>预留作品位——记录自己长期使用并亲测好用的免费开源软件与学习资源。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION: CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <span class="section-kicker">CONTACT</span>
+          <h2 class="section-title">保持联系</h2>
+          <p>欢迎在 GitHub 上关注我的最新动态，或随时交流有趣的想法、开源工具与 AI 玩法。</p>
+        </div>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="https://github.com/lcmybob-alt" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"></path>
+            </svg>
+            GitHub · @lcmybob-alt
+          </a>
+          <!-- 需要公开邮箱或社交链接时，取消下方注释并替换地址即可 -->
+          <!-- <a class="btn btn-secondary" href="mailto:you@example.com">发送邮件</a> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> lcmybob-alt · Hosted on GitHub Pages</p>
+      <a href="#top" class="footer-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
